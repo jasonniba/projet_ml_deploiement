@@ -1,6 +1,6 @@
-# Projet ML - Prédiction d'Attrition Employé
+# Projet ML - Prédoction de départs d'employés
 
-Ce projet permet de prédire le risque d'attrition d'un employé à partir de données RH.
+Ce projet permet de prédire les départs d'employés à partir de données RH.
 
 ## Contenu du projet
 

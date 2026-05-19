@@ -12,6 +12,11 @@ pinned: false
 
 Application de machine learning déployée avec Hugging Face Spaces.
 
+# Liens du projet
+
+- Github : https://github.com/jasonniba/new_projet_ml_deployment
+- Hugging Face : https:/huggingface.co/spaces/jasonniba/new_ml_project_deployment 
+
 ## Description 
 
 Ce projet a pour objectif de développer, tester et deployer une solution de Machine Learning qui va nous servir à prédire les départs de salariés dans une entreprise 
@@ -56,3 +61,31 @@ PROJET_ML_DEPLOIEMENT
     |---test_api.py
     |---test_model.py
     |---test_validation.py
+
+# Installation 
+
+git clone https://.com/jasonniba/new_projet_ml_deployment.git
+cd projet_ml_deployment
+
+pip install -r requirements.txt
+
+# Lancement de l'application DAST API
+
+Dans Git :
+
+uvicorn src.api.main:app --reload --host 0.0.0.0 --port 8080
+
+Swagger :
+
+htpp://127.0.01.8080/docs
+
+# Lancement de l'interface GRADIO
+
+Dans Git :
+
+python app.py
+
+En local :
+
+http://127.0.0.1:7860
+
